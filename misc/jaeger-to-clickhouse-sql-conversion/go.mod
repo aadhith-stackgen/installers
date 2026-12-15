@@ -1,11 +1,8 @@
 module main.go
 
-go 1.17
+go 1.25
 
-require (
-	github.com/golang/protobuf v1.5.2
-	github.com/jaegertracing/jaeger v1.37.0
-)
+require github.com/jaegertracing/jaeger v1.37.0
 
 require (
 	github.com/gogo/protobuf v1.3.2 // indirect
@@ -15,5 +12,4 @@ require (
 	go.uber.org/atomic v1.10.0 // indirect
 	go.uber.org/multierr v1.8.0 // indirect
 	go.uber.org/zap v1.23.0 // indirect
-	google.golang.org/protobuf v1.28.1 // indirect
 )
